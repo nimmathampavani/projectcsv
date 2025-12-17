@@ -1,0 +1,3 @@
+name,age,email,salary,reason
+Jahnavi,,jan163@email,60000,age_required;email_regex_invalid
+Avinash,22,avinash@invalid,abc,salary_type_error;email_regex_invalid

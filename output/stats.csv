@@ -1,0 +1,6 @@
+total_rows,valid_rows,reject_rows,valid_percent
+4,2,2,50.0
+error_type,count
+email_regex_invalid,2
+age_required,1
+salary_type_error,1
